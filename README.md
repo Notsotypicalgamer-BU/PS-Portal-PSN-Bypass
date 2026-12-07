@@ -144,6 +144,8 @@ grep <portal-ip> /proc/net/nf_conntrack | grep 9296
 
 ## Example deployment
 
+> Just what this was tested on — none of it is required. Any equivalent hardware works.
+
 - **Travel router:** GL.iNet Slate AX (GL-AXT1800), OpenWrt 23.05 / firmware 4.8.3, repeater mode.
 - **Home server:** Unraid 7.2.4.
 - **Console:** PS5 Pro (14.23, stock).
